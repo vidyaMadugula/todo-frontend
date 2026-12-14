@@ -73,3 +73,4 @@ export default defineConfig([
 ])
 
 ```
+This project uses React and Vite for the frontend.
